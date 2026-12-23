@@ -102,6 +102,12 @@ You need Node.js, [pnpm](https://pnpm.io/) and a PostgreSQL database.
 
 The web app looks for the server at `http://localhost:3000`. To use another address, such as when testing on a phone, set `EXPO_PUBLIC_API_URL` in `artifacts/pasabay/.env`.
 
+## Team
+
+- Ethan Job Leones
+- Jan Ethan Baltazar
+- Ashton Dwayne Paro-an
+
 ## Project status
 
 This is a hackathon prototype, built with the help of AI coding tools, and is not ready for real passengers. The main gaps are:
